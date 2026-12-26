@@ -1,5 +1,8 @@
 # Linkwright — Computational Molecular Research
 
+**Official application:** https://linkwright-beta-api.onrender.com/  
+The previous marketing landing page is preserved at [landing-legacy.html](./landing-legacy.html). GitHub Pages redirects visitors to the official research workspace.
+
 This repository contains the public GitHub Pages landing site plus the Linkwright v0.4.2 FastAPI/RDKit research application.
 
 - Public site: `https://singhadd25-sys.github.io/linkwright-Platform/`
